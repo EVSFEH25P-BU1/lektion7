@@ -1,0 +1,20 @@
+meta {
+  name: Exercise 9
+  type: http
+  seq: 10
+}
+
+post {
+  url: http://localhost:3000/exercise-9/:string
+  body: none
+  auth: inherit
+}
+
+params:path {
+  string: Hej!
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

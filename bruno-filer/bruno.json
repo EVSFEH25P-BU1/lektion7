@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Lektion7-BU1",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
